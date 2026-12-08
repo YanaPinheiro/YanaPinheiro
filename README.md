@@ -1,6 +1,6 @@
 # Yana Carolina Pinheiro Machado 👋
 
-**M.Sc. Candidate in Geophysics** | Computational Geophysics & Artificial Intelligence Researcher in Geosciences  
+**M.Sc. in Geophysics** | Computational Geophysics & Artificial Intelligence Researcher in Geosciences  
 *Federal University of Pará (UFPA) | CNPq Scholarship Holder*
 
 ---
